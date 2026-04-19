@@ -1,0 +1,10 @@
+{% block sw_profile_index_tabs_item_search_preferences %}
+    {% parent %}
+
+    <sw-tabs-item
+        :route="{ name: 'sw.profile.index.dataViewSettings' }"
+        :title="$tc('dataView.settings.tabTitle')"
+    >
+        {{ $tc('dataView.settings.tabTitle') }}
+    </sw-tabs-item>
+{% endblock %}

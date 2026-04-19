@@ -1,0 +1,17 @@
+{% block data_view_generic_detail_tab %}
+<div class="data-view-generic-detail-tab">
+    <sw-card
+        title="DataView"
+        position-identifier="data-view-generic-detail-tab"
+    >
+        <dv-json-editor
+            v-if="entityData"
+            :value="entityData"
+            :entity="entityKey"
+            :entity-id="entityId"
+        />
+        <sw-loader v-else-if="isLoading" />
+        <p v-else>{{ $tc('dataView.tab.noData') }}</p>
+    </sw-card>
+</div>
+{% endblock %}

@@ -1,0 +1,9 @@
+import './component/dv-settings-store';
+import './component/dv-generic-detail-tab';
+import './component/dv-json-editor';
+import './module/sw-profile';
+import './module/sw-customer';
+import './module/sw-order';
+import './module/sw-product';
+import './module/sw-promotion-v2';
+import './module/sw-sales-channel';

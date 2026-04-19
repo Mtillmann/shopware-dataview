@@ -1,0 +1,45 @@
+{% block sw_profile_data_view_settings %}
+<div class="sw-profile-data-view-settings">
+    <sw-card
+        :title="$tc('dataView.settings.generalCard.title')"
+        position-identifier="sw-profile-data-view-settings-general"
+    >
+        <sw-switch-field
+            :value="expandAll"
+            :label="$tc('dataView.settings.generalCard.expandAll')"
+            @change="onExpandAllChange($event)"
+        />
+
+        <sw-switch-field
+            :value="prettyPrint"
+            :label="$tc('dataView.settings.generalCard.prettyPrint')"
+            @change="onPrettyPrintChange($event)"
+        />
+
+        <sw-switch-field
+            :value="domainPrefix"
+            :label="$tc('dataView.settings.generalCard.domainPrefix')"
+            @change="onDomainPrefixChange($event)"
+        />
+    </sw-card>
+
+    <sw-card
+        :title="$tc('dataView.settings.entitiesCard.title')"
+        position-identifier="sw-profile-data-view-settings"
+    >
+        <template v-for="entity in entities" :key="entity.key">
+            <sw-switch-field
+                :value="dataViewSettingsStore.isEnabled(entity.key)"
+                :label="entity.label"
+                @change="onToggle(entity.key, $event)"
+            />
+        </template>
+
+        <sw-divider />
+
+        <sw-button @click="onToggleAll(!allEnabled)">
+            {{ allEnabled ? $tc('dataView.settings.entitiesCard.disableAll') : $tc('dataView.settings.entitiesCard.enableAll') }}
+        </sw-button>
+    </sw-card>
+</div>
+{% endblock %}

@@ -1,0 +1,35 @@
+{
+    "dataView": {
+        "settings": {
+            "tabTitle": "DataView Settings",
+            "generalCard": {
+                "title": "General settings",
+                "expandAll": "Expand all by default",
+                "prettyPrint": "Pretty print JSON (copy & download)",
+                "domainPrefix": "Prefix download filename with current domain"
+            },
+            "entitiesCard": {
+                "title": "Show DataView tab on",
+                "enableAll": "Enable all",
+                "disableAll": "Disable all"
+            },
+            "entities": {
+                "product": "Products",
+                "order": "Orders",
+                "customer": "Customers",
+                "salesChannel": "Sales Channels",
+                "promotion": "Promotions"
+            }
+        },
+        "editor": {
+            "copyTitle": "Copy JSON",
+            "downloadTitle": "Download JSON",
+            "filterPlaceholder": "jsonquery filter…",
+            "savedQueriesTitle": "Saved queries",
+            "saveCurrent": "Save current",
+            "noSavedQueries": "No saved queries",
+            "deleteQuery": "Delete"        },
+        "tab": {
+            "noData": "No data available."        }
+    }
+}

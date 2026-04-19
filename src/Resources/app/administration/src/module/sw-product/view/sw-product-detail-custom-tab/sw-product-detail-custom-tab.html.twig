@@ -1,0 +1,19 @@
+{% block data_view_sw_product_detail_custom_tab %}
+<div class="data-view-detail-tab">
+    <sw-card
+        title="DataView"
+        position-identifier="data-view-detail-tab"
+    >
+        <dv-json-editor
+            v-if="product"
+            :value="product"
+            entity="product"
+            :entity-id="$route.params.id"
+        />
+
+        <p v-else>
+            {{ $tc('dataView.tab.noData') }}
+        </p>
+    </sw-card>
+</div>
+{% endblock %}

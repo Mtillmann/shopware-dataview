@@ -1,0 +1,12 @@
+{% block sw_promotion_v2_detail_content_tabs_discounts %}
+    {% parent %}
+
+    <sw-tabs-item
+        v-if="showDataViewTab"
+        :route="{ name: 'sw.promotion.v2.detail.dataView', params: { id: $route.params.id } }"
+        title="DataView"
+        :disabled="!promotionId || undefined"
+    >
+        DataView
+    </sw-tabs-item>
+{% endblock %}

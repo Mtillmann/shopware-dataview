@@ -1,0 +1,35 @@
+{
+    "dataView": {
+        "settings": {
+            "tabTitle": "DataView-Einstellungen",
+            "generalCard": {
+                "title": "Allgemeine Einstellungen",
+                "expandAll": "Standardmäßig alles ausklappen",
+                "prettyPrint": "JSON formatieren (Kopieren & Herunterladen)",
+                "domainPrefix": "Download-Dateiname mit aktueller Domain beginnen"
+            },
+            "entitiesCard": {
+                "title": "DataView-Tab anzeigen bei",
+                "enableAll": "Alle aktivieren",
+                "disableAll": "Alle deaktivieren"
+            },
+            "entities": {
+                "product": "Produkte",
+                "order": "Bestellungen",
+                "customer": "Kunden",
+                "salesChannel": "Verkaufskanäle",
+                "promotion": "Aktionen"
+            }
+        },
+        "editor": {
+            "copyTitle": "JSON kopieren",
+            "downloadTitle": "JSON herunterladen",
+            "filterPlaceholder": "jsonquery Filter…",
+            "savedQueriesTitle": "Gespeicherte Abfragen",
+            "saveCurrent": "Aktuelle speichern",
+            "noSavedQueries": "Keine gespeicherten Abfragen",
+            "deleteQuery": "Löschen"        },
+        "tab": {
+            "noData": "Keine Daten verf\u00fcgbar."        }
+    }
+}
