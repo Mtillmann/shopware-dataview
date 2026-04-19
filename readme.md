@@ -32,7 +32,7 @@ Add to your Shopware project's `composer.json`:
     "repositories": [
         {
             "type": "vcs",
-            "url": "https://github.com/Mtillmann/dataview"
+            "url": "https://github.com/Mtillmann/shopware-dataview"
         }
     ]
 }
@@ -41,7 +41,7 @@ Add to your Shopware project's `composer.json`:
 Then run:
 
 ```bash
-composer require mtillmann/dataview
+composer require mtillmann/shopware-dataview
 php bin/console plugin:refresh
 php bin/console plugin:install --activate DataView
 php bin/console cache:clear
