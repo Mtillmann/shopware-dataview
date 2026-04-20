@@ -47,6 +47,14 @@ php bin/console plugin:install --activate DataView
 php bin/console cache:clear
 ```
 
+## Setup
+
+Once installed, navigate to your _user profile settings_, then "DataView Settings" and enable the DataView plugin for some entities.
+
+The plugin rather is enabled on a per user basis, than globally, to prevent less tech-savvy users from being overwhelmed or confused.
+
+
+
 ## Uninstallation
 
 ```bash
@@ -55,12 +63,6 @@ php bin/console plugin:uninstall DataView
 php bin/console cache:clear
 composer remove mtillmann/shopware-dataview
 ```
-
-## Setup
-
-Once installed, navigate to your _user profile settings_, then "DataView Settings" and enable the DataView plugin for some entities.
-
-The plugin rather is enabled on a per user basis, than globally, to prevent less tech-savvy users from being overwhelmed or confused.
 
 
 ## Acknowledgements

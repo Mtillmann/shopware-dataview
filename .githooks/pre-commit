@@ -1,0 +1,20 @@
+#!/bin/sh
+# Check: if src JS/CSS changed, compiled assets must also be staged
+
+SRC_CHANGED=$(git diff --cached --name-only | grep -E '^src/Resources/app/administration/src/.*\.(js|css|twig)$')
+COMPILED_CHANGED=$(git diff --cached --name-only | grep -E '^src/Resources/public/administration/')
+
+if [ -n "$SRC_CHANGED" ] && [ -z "$COMPILED_CHANGED" ]; then
+    echo ""
+    echo "ERROR: Administration source files changed but compiled assets are not staged."
+    echo ""
+    echo "Run inside DDEV container:"
+    echo "  ddev exec bin/build-administration.sh"
+    echo ""
+    echo "Then stage the output:"
+    echo "  git add src/Resources/public/"
+    echo ""
+    exit 1
+fi
+
+exit 0

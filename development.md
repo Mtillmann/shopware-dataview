@@ -51,3 +51,13 @@ ddev exec bin/build-administration.sh
 ```
 
 Then commit the output in `src/Resources/public/` so it ships with the plugin via Composer.
+
+## Git hooks
+
+A pre-commit hook warns if source files changed but compiled assets are not staged.
+
+Run once after cloning to activate:
+
+```bash
+git config core.hooksPath .githooks
+```
