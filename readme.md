@@ -41,7 +41,7 @@ Add to your Shopware project's `composer.json`:
 Then run:
 
 ```bash
-composer require mtillmann/shopware-dataview
+composer require mtillmann/shopware-dataview:@dev
 php bin/console plugin:refresh
 php bin/console plugin:install --activate DataView
 php bin/console cache:clear
