@@ -1,0 +1,25 @@
+{
+  "base": "/bundles/dataview/administration/",
+  "entryPoints": {
+    "data-view": {
+      "css": [
+        "/bundles/dataview/administration/assets/data-view-7MyMyTqq.css"
+      ],
+      "dynamic": [],
+      "js": [
+        "/bundles/dataview/administration/assets/data-view-D_Vgtd5s.js"
+      ],
+      "legacy": false,
+      "preload": []
+    }
+  },
+  "legacy": false,
+  "metadatas": {},
+  "version": [
+    "7.1.0",
+    7,
+    1,
+    0
+  ],
+  "viteServer": null
+}

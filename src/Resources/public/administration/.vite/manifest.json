@@ -1,0 +1,18 @@
+{
+  "../node_modules/jsoneditor/dist/img/jsoneditor-icons.svg": {
+    "file": "assets/jsoneditor-icons-CIlYC0TY.svg",
+    "src": "../node_modules/jsoneditor/dist/img/jsoneditor-icons.svg"
+  },
+  "main.js": {
+    "file": "assets/data-view-D_Vgtd5s.js",
+    "name": "data-view",
+    "src": "main.js",
+    "isEntry": true,
+    "css": [
+      "assets/data-view-7MyMyTqq.css"
+    ],
+    "assets": [
+      "assets/jsoneditor-icons-CIlYC0TY.svg"
+    ]
+  }
+}
